@@ -1,0 +1,14 @@
+scikit-learn
+torch
+transformers
+jsonlines
+haystack-ai
+typer==0.15.1
+click==8.1.7  
+pycparser==2.22
+networkx
+matplotlib
+toml
+openai
+tree-sitter==0.23.0
+tree-sitter-rust==0.23.0

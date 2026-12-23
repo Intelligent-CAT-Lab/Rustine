@@ -1,5 +1,3 @@
-# :warning: 
-> This repository currently contains only the tool artifacts. The source code has been temporarily removed and **will be released upon acceptance of the associated paper**.
 # Rustine Overview
 Rustine uses static and dynamic analysis and large language models to translate C repositories to safe Rust. 
 
